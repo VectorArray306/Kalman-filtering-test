@@ -26,9 +26,21 @@ struct CivilTime {
 
 double daysSinceUnixEpoch(int year, int month, int day) {
     year -= (month <= 2);
-    const int era = (year >= 0 ? year : year - 399) / 400;
+    int year_for_era;
+    if (year >= 0) {
+        year_for_era = year;
+    } else {
+        year_for_era = year - 399;
+    }
+    const int era = year_for_era / 400;
     const unsigned yoe = static_cast<unsigned>(year - era * 400);
-    const unsigned doy = (153 * (month + (month > 2 ? -3 : 9)) + 2) / 5 + day - 1;
+    int month_offset;
+    if (month > 2) {
+        month_offset = -3;
+    } else {
+        month_offset = 9;
+    }
+    const unsigned doy = (153 * (month + month_offset) + 2) / 5 + day - 1;
     const unsigned doe = yoe * 365 + yoe / 4 - yoe / 100 + doy;
     return static_cast<double>(era * 146097 + static_cast<int>(doe) - 719468);
 }

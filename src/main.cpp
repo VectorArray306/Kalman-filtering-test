@@ -61,7 +61,12 @@ void writeCsv(const std::filesystem::path& path,
 
 int main(int argc, char** argv) {
     try {
-        const std::filesystem::path requested = (argc >= 2) ? argv[1] : "data/sample_oxts";
+        std::filesystem::path requested;
+        if (argc >= 2) {
+            requested = argv[1];
+        } else {
+            requested = "data/sample_oxts";
+        }
         const auto dataset = findDataset(requested);
         const auto packets = loadKittiOxts(dataset);
         if (packets.empty()) {
@@ -108,15 +113,22 @@ int main(int argc, char** argv) {
             const Eigen::VectorXd state = ekf.getState();
             imu_xs[i] = imu_x;
             imu_ys[i] = imu_y;
-            ekf_xs[i] = state.size() > 0 ? state(0) : std::numeric_limits<double>::quiet_NaN();
-            ekf_ys[i] = state.size() > 1 ? state(1) : std::numeric_limits<double>::quiet_NaN();
+            if (state.size() > 0) {
+                ekf_xs[i] = state(0);
+            } else {
+                ekf_xs[i] = std::numeric_limits<double>::quiet_NaN();
+            }
+            if (state.size() > 1) {
+                ekf_ys[i] = state(1);
+            } else {
+                ekf_ys[i] = std::numeric_limits<double>::quiet_NaN();
+            }
         }
 
         const auto csv_path = std::filesystem::current_path() / "output" / "trajectory.csv";
         writeCsv(csv_path, packets, imu_xs, imu_ys, ekf_xs, ekf_ys);
         std::cout << "Loaded " << packets.size() << " OXTS frames from " << dataset << '\n'
-                  << "Wrote " << csv_path << '\n'
-                  << "Plot: python3 scripts/plot_trajectory.py\n";
+                  << "Wrote " << csv_path << '\n';
         return 0;
     } catch (const std::exception& ex) {
         std::cerr << "Error: " << ex.what() << '\n';
