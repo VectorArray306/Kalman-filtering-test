@@ -1,5 +1,6 @@
 #include "ekf.hpp"
 #include "KITTI_parser.hpp"
+#include "phone_gps.hpp"
 
 #include <cmath>
 #include <filesystem>
@@ -68,7 +69,8 @@ int main(int argc, char** argv) {
             requested = "data/sample_oxts";
         }
         const auto dataset = findDataset(requested);
-        const auto packets = loadKittiOxts(dataset);
+        const bool phone = isPhyphoxGps(dataset);
+        const auto packets = phone ? loadPhyphoxGps(dataset) : loadKittiOxts(dataset);
         if (packets.empty()) {
             std::cerr << "No packets in " << dataset << '\n';
             return 1;
@@ -127,7 +129,8 @@ int main(int argc, char** argv) {
 
         const auto csv_path = std::filesystem::current_path() / "output" / "trajectory.csv";
         writeCsv(csv_path, packets, imu_xs, imu_ys, ekf_xs, ekf_ys);
-        std::cout << "Loaded " << packets.size() << " OXTS frames from " << dataset << '\n'
+        std::cout << "Loaded " << packets.size() << (phone ? " phone GPS fixes from " : " OXTS frames from ")
+                  << dataset << '\n'
                   << "Wrote " << csv_path << '\n';
         return 0;
     } catch (const std::exception& ex) {

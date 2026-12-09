@@ -20,6 +20,7 @@ FetchContent_MakeAvailable(Eigen3)
 add_executable(ekf_fusion
     src/main.cpp
         src/KITTI_parser.cpp
+    src/phone_gps.cpp
     src/ekf.cpp
 )
 target_include_directories(ekf_fusion PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)

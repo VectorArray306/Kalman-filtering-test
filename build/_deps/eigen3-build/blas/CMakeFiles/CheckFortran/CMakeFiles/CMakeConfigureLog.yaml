@@ -1,0 +1,2242 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+      - "/bin/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/uname"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/uname"
+      - "/home/srikartandulwadikar/.opencode/bin/uname"
+      - "/home/srikartandulwadikar/.npm-global/bin/uname"
+      - "/home/srikartandulwadikar/.local/bin/uname"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/uname"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/uname"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/uname"
+      - "/tmp/.mount_CursorgoMBII/usr/games/uname"
+      - "/tmp/.mount_CursorgoMBII/bin/uname"
+      - "/tmp/.mount_CursorgoMBII/sbin/uname"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/uname"
+      - "/home/srikartandulwadikar/.cargo/bin/uname"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/uname"
+      - "/home/srikartandulwadikar/bin/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      The system is: Linux - 7.3.6-200.fc44.x86_64 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:89 (_cmake_find_compiler)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_Fortran_COMPILER"
+    description: "Fortran compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gfortran"
+      - "f95"
+      - "ftn"
+      - "ifx"
+      - "ifort"
+      - "nvfortran"
+      - "pgfortran"
+      - "lf95"
+      - "xlf"
+      - "fort"
+      - "flang"
+      - "lfortran"
+      - "frt"
+      - "nagfor"
+    candidate_directories:
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/bin/gfortran"
+      - "/usr/bin/f95"
+      - "/usr/bin/ftn"
+      - "/usr/bin/ifx"
+      - "/usr/bin/ifort"
+      - "/usr/bin/nvfortran"
+      - "/usr/bin/pgfortran"
+      - "/usr/bin/lf95"
+      - "/usr/bin/xlf"
+      - "/usr/bin/fort"
+      - "/usr/bin/flang"
+      - "/usr/bin/lfortran"
+      - "/usr/bin/frt"
+      - "/usr/bin/nagfor"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: -v 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: -v;-c 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: -fpp 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: --cpp-infer 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: -v 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: -v;-c 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: -fpp 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeFortranCompilerId.F.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+      - "/home/srikartandulwadikar/CLionProjects/sensor_fusion_test/build/_deps/eigen3-src/cmake/"
+    found: "/usr/share/cmake/Modules/CMakeFortranCompilerId.F.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" failed.
+      Compiler: CMAKE_Fortran_COMPILER-NOTFOUND 
+      Build flags: 
+      Id flags: --cpp-infer 
+      
+      The output was:
+      no such file or directory
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/ar"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/ar"
+      - "/home/srikartandulwadikar/.opencode/bin/ar"
+      - "/home/srikartandulwadikar/.npm-global/bin/ar"
+      - "/home/srikartandulwadikar/.local/bin/ar"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/ar"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/ar"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/ar"
+      - "/tmp/.mount_CursorgoMBII/usr/games/ar"
+      - "/tmp/.mount_CursorgoMBII/bin/ar"
+      - "/tmp/.mount_CursorgoMBII/sbin/ar"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/ar"
+      - "/home/srikartandulwadikar/.cargo/bin/ar"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/ar"
+      - "/home/srikartandulwadikar/bin/ar"
+      - "/usr/local/bin/ar"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/ranlib"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/ranlib"
+      - "/home/srikartandulwadikar/.opencode/bin/ranlib"
+      - "/home/srikartandulwadikar/.npm-global/bin/ranlib"
+      - "/home/srikartandulwadikar/.local/bin/ranlib"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/ranlib"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/ranlib"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/ranlib"
+      - "/tmp/.mount_CursorgoMBII/usr/games/ranlib"
+      - "/tmp/.mount_CursorgoMBII/bin/ranlib"
+      - "/tmp/.mount_CursorgoMBII/sbin/ranlib"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/ranlib"
+      - "/home/srikartandulwadikar/.cargo/bin/ranlib"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/ranlib"
+      - "/home/srikartandulwadikar/bin/ranlib"
+      - "/usr/local/bin/ranlib"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/strip"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/strip"
+      - "/home/srikartandulwadikar/.opencode/bin/strip"
+      - "/home/srikartandulwadikar/.npm-global/bin/strip"
+      - "/home/srikartandulwadikar/.local/bin/strip"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/strip"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/strip"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/strip"
+      - "/tmp/.mount_CursorgoMBII/usr/games/strip"
+      - "/tmp/.mount_CursorgoMBII/bin/strip"
+      - "/tmp/.mount_CursorgoMBII/sbin/strip"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/strip"
+      - "/home/srikartandulwadikar/.cargo/bin/strip"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/strip"
+      - "/home/srikartandulwadikar/bin/strip"
+      - "/usr/local/bin/strip"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/ld"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/ld"
+      - "/home/srikartandulwadikar/.opencode/bin/ld"
+      - "/home/srikartandulwadikar/.npm-global/bin/ld"
+      - "/home/srikartandulwadikar/.local/bin/ld"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/ld"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/ld"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/ld"
+      - "/tmp/.mount_CursorgoMBII/usr/games/ld"
+      - "/tmp/.mount_CursorgoMBII/bin/ld"
+      - "/tmp/.mount_CursorgoMBII/sbin/ld"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/ld"
+      - "/home/srikartandulwadikar/.cargo/bin/ld"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/ld"
+      - "/home/srikartandulwadikar/bin/ld"
+      - "/usr/local/bin/ld"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/nm"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/nm"
+      - "/home/srikartandulwadikar/.opencode/bin/nm"
+      - "/home/srikartandulwadikar/.npm-global/bin/nm"
+      - "/home/srikartandulwadikar/.local/bin/nm"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/nm"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/nm"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/nm"
+      - "/tmp/.mount_CursorgoMBII/usr/games/nm"
+      - "/tmp/.mount_CursorgoMBII/bin/nm"
+      - "/tmp/.mount_CursorgoMBII/sbin/nm"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/nm"
+      - "/home/srikartandulwadikar/.cargo/bin/nm"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/nm"
+      - "/home/srikartandulwadikar/bin/nm"
+      - "/usr/local/bin/nm"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/objdump"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/objdump"
+      - "/home/srikartandulwadikar/.opencode/bin/objdump"
+      - "/home/srikartandulwadikar/.npm-global/bin/objdump"
+      - "/home/srikartandulwadikar/.local/bin/objdump"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/objdump"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/objdump"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/objdump"
+      - "/tmp/.mount_CursorgoMBII/usr/games/objdump"
+      - "/tmp/.mount_CursorgoMBII/bin/objdump"
+      - "/tmp/.mount_CursorgoMBII/sbin/objdump"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/objdump"
+      - "/home/srikartandulwadikar/.cargo/bin/objdump"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/objdump"
+      - "/home/srikartandulwadikar/bin/objdump"
+      - "/usr/local/bin/objdump"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/objcopy"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/objcopy"
+      - "/home/srikartandulwadikar/.opencode/bin/objcopy"
+      - "/home/srikartandulwadikar/.npm-global/bin/objcopy"
+      - "/home/srikartandulwadikar/.local/bin/objcopy"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/objcopy"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/objcopy"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/objcopy"
+      - "/tmp/.mount_CursorgoMBII/usr/games/objcopy"
+      - "/tmp/.mount_CursorgoMBII/bin/objcopy"
+      - "/tmp/.mount_CursorgoMBII/sbin/objcopy"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/objcopy"
+      - "/home/srikartandulwadikar/.cargo/bin/objcopy"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/objcopy"
+      - "/home/srikartandulwadikar/bin/objcopy"
+      - "/usr/local/bin/objcopy"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/readelf"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/readelf"
+      - "/home/srikartandulwadikar/.opencode/bin/readelf"
+      - "/home/srikartandulwadikar/.npm-global/bin/readelf"
+      - "/home/srikartandulwadikar/.local/bin/readelf"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/readelf"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/readelf"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/readelf"
+      - "/tmp/.mount_CursorgoMBII/usr/games/readelf"
+      - "/tmp/.mount_CursorgoMBII/bin/readelf"
+      - "/tmp/.mount_CursorgoMBII/sbin/readelf"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/readelf"
+      - "/home/srikartandulwadikar/.cargo/bin/readelf"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/readelf"
+      - "/home/srikartandulwadikar/bin/readelf"
+      - "/usr/local/bin/readelf"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/dlltool"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/dlltool"
+      - "/home/srikartandulwadikar/.opencode/bin/dlltool"
+      - "/home/srikartandulwadikar/.npm-global/bin/dlltool"
+      - "/home/srikartandulwadikar/.local/bin/dlltool"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/dlltool"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/dlltool"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/dlltool"
+      - "/tmp/.mount_CursorgoMBII/usr/games/dlltool"
+      - "/tmp/.mount_CursorgoMBII/bin/dlltool"
+      - "/tmp/.mount_CursorgoMBII/sbin/dlltool"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/dlltool"
+      - "/home/srikartandulwadikar/.cargo/bin/dlltool"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/dlltool"
+      - "/home/srikartandulwadikar/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/bin/dlltool"
+      - "/var/lib/snapd/snap/bin/dlltool"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/addr2line"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/addr2line"
+      - "/home/srikartandulwadikar/.opencode/bin/addr2line"
+      - "/home/srikartandulwadikar/.npm-global/bin/addr2line"
+      - "/home/srikartandulwadikar/.local/bin/addr2line"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/addr2line"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/addr2line"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/addr2line"
+      - "/tmp/.mount_CursorgoMBII/usr/games/addr2line"
+      - "/tmp/.mount_CursorgoMBII/bin/addr2line"
+      - "/tmp/.mount_CursorgoMBII/sbin/addr2line"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/addr2line"
+      - "/home/srikartandulwadikar/.cargo/bin/addr2line"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/addr2line"
+      - "/home/srikartandulwadikar/bin/addr2line"
+      - "/usr/local/bin/addr2line"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:313 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/local/cuda-13.5/bin/"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/"
+      - "/home/srikartandulwadikar/.opencode/bin/"
+      - "/home/srikartandulwadikar/.npm-global/bin/"
+      - "/home/srikartandulwadikar/.local/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+      - "/tmp/.mount_CursorgoMBII/usr/games/"
+      - "/tmp/.mount_CursorgoMBII/bin/"
+      - "/tmp/.mount_CursorgoMBII/sbin/"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/"
+      - "/home/srikartandulwadikar/.cargo/bin/"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/"
+      - "/home/srikartandulwadikar/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/local/cuda-13.5/bin/tapi"
+      - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/tapi"
+      - "/home/srikartandulwadikar/.opencode/bin/tapi"
+      - "/home/srikartandulwadikar/.npm-global/bin/tapi"
+      - "/home/srikartandulwadikar/.local/bin/tapi"
+      - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin/tapi"
+      - "/tmp/.mount_CursorgoMBII/usr/bin/tapi"
+      - "/tmp/.mount_CursorgoMBII/usr/sbin/tapi"
+      - "/tmp/.mount_CursorgoMBII/usr/games/tapi"
+      - "/tmp/.mount_CursorgoMBII/bin/tapi"
+      - "/tmp/.mount_CursorgoMBII/sbin/tapi"
+      - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin/tapi"
+      - "/home/srikartandulwadikar/.cargo/bin/tapi"
+      - "/home/srikartandulwadikar/google-cloud-sdk/bin/tapi"
+      - "/home/srikartandulwadikar/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/bin/tapi"
+      - "/var/lib/snapd/snap/bin/tapi"
+      - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/share/cursor/resources/app/node_modules/@cursor/ripgrep-linux-x64/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/tmp/.mount_CursorgoMBII/usr/bin/"
+        - "/tmp/.mount_CursorgoMBII/usr/sbin/"
+        - "/tmp/.mount_CursorgoMBII/usr/games/"
+        - "/tmp/.mount_CursorgoMBII/bin/"
+        - "/tmp/.mount_CursorgoMBII/sbin/"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin"
+        - "/usr/local/cuda-13.5/bin"
+        - "/home/srikartandulwadikar/.cargo/bin"
+        - "/home/srikartandulwadikar/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin"
+        - "/home/srikartandulwadikar/google-cloud-sdk/bin"
+        - "/home/srikartandulwadikar/.opencode/bin"
+        - "/home/srikartandulwadikar/.npm-global/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/.local/bin"
+        - "/home/srikartandulwadikar/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/srikartandulwadikar/.local/share/JetBrains/Toolbox/scripts"
+...
