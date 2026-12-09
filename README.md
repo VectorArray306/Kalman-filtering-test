@@ -25,9 +25,9 @@ The program also computes a motion-sensor-only path alongside the filtered path 
 
 ### Software and build
 
-- **Language:** C++17 (no compiler extensions).
+- **Language:** C++17.
 - **Build system:** CMake 3.16 or newer.
-- **Math library:** Eigen 3.4.0, fetched automatically during configuration.
+- **Math library:** Eigen 3.4.0
 - **Plotting:** Python 3 with `pandas` and `matplotlib`.
 
 ### Filter model
@@ -65,9 +65,9 @@ The filter rejects most of the 2.57 m GPS noise and stays within 0.36 m of the r
 
 ![EKF trajectory plot for the KITTI OXTS sample](output/kitti_trajectory_plot.png)
 
-### Dataset 2: Custom phone GPS recording (Phyphox)
+### Dataset 2: Custom phone GPS recording
 
-The recording is a phyphox 1.3.0 "Location (GPS)" export from a Nothing phone (model A015), saved in this repo as `data/phone_gps_2026-12-09/`. The file the loader reads is `data/phone_gps_2026-12-09/Raw Data.csv`. It is a tab-separated table of time, latitude, longitude, speed, direction, and horizontal accuracy. Fixes worse than 15 m of horizontal accuracy, or moving at 0.4 m/s or slower, are dropped before the filter runs.
+The , saved in this repo as `data/phone_gps_2026-12-09/`. The file the loader reads is `data/phone_gps_2026-12-09/Raw Data.csv`. It is a tab-separated table of time, latitude, longitude, speed, direction, and horizontal accuracy. Fixes worse than 15 m of horizontal accuracy, or moving at 0.4 m/s or slower, are dropped before the filter runs.
 
 After those cuts, 309 GPS fixes remain, covering 309.29 seconds (about 5 minutes) and a 481.48 m route (East: -3.98 to 109.02 m, North: -19.30 to 164.20 m). Every kept fix triggers a GPS update. The export has no accelerometer or gyroscope samples, so the filter coasts at constant velocity between fixes.
 
