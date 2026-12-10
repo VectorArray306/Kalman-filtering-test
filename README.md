@@ -13,13 +13,6 @@ This program uses an Extended Kalman Filter (EKF), a standard math method for bl
 
 The program also computes a motion-sensor-only path alongside the filtered path so you can compare the two against the reference trajectory.
 
-## Project layout
-
-- `src/ekf.cpp`, `include/ekf.hpp`: The 2D position filter.
-- `src/KITTI_parser.cpp`, `include/KITTI_parser.hpp`: Reads KITTI OXTS driving logs and converts latitude and longitude into local East and North meters.
-- `src/phone_gps.cpp`, `include/phone_gps.hpp`: Reads phone GPS exports recorded with the Phyphox app.
-- `src/main.cpp`: Loads the chosen dataset, runs the filter, and writes `output/trajectory.csv`.
-- `scripts/plot_trajectory.py`: Plots the reference path, raw GPS points, motion-only path, and filtered path to `output/trajectory_plot.png`.
 
 ## Technical specifications
 
