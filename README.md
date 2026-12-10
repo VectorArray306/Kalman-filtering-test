@@ -74,7 +74,7 @@ After those cuts, 309 GPS fixes remain, covering 309.29 seconds (about 5 minutes
 | Path | RMSE vs. raw GPS (m) | Mean difference (m) | Max difference (m) | Final difference (m) |
 | --- | --- | --- | --- | --- |
 | EKF fused | 2.470 | 2.081 | 8.862 | 1.098 |
-| IMU-only (no IMU data) | 116.759 | 109.420 | 176.033 | 20.690 |
+| Prediction | 116.759 | 109.420 | 176.033 | 20.690 |
 
 Because the phone recording has no separate external ground truth, the raw GPS fixes serve as the reference column in `output/trajectory.csv`. The EKF smooths out jitter in the raw fixes while following the route, with its largest lag (8.86 m) occurring during initial velocity ramp-up and sharp turns. Because no IMU measurements are present, the IMU-only line remains fixed at the origin `(0, 0)`.
 
